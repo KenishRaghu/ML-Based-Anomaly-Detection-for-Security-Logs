@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/security_logs.csv
+data/flagged.csv
+data/_input.csv
+models/*.joblib
+models/metrics.json
+dashboard/dashboard.png
